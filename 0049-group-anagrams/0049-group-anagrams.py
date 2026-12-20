@@ -1,3 +1,4 @@
+
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
         # create dict to store different groups of letters
@@ -16,4 +17,5 @@ class Solution:
                 
         # return the dict as a list
         return list(seen.values())
+
        
