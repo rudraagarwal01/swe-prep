@@ -1,5 +1,6 @@
 class Solution:
     def isValid(self, s: str) -> bool:
+        # only open brackets go onto stack
         stack = []
 
         # create a dict to match each type of bracket
