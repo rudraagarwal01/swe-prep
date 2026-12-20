@@ -26,6 +26,10 @@ class Solution:
         # If the stack is empty, all brackets were matched.
         return not stack
 
+        
+
+        
+
             
 
                     
